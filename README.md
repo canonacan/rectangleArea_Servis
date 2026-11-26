@@ -19,7 +19,7 @@ Projede ayrıca negatif değer kontrolü bulunmaktadır.
 ## Proje Yapısı
 
 ```text
-RectangleArea_Servis/
+rectanglearea_servis/
 ├── alan_interfaces/
 │   ├── srv/
 │   │   └── RectangleArea.srv
@@ -53,27 +53,28 @@ bool success
 ```
 
 **İstek alanları:**
+
 - `width`: Dikdörtgenin genişliği.
 - `height`: Dikdörtgenin yüksekliği.
 
 **Yanıt alanları:**
+
 - `area`: Hesaplanan dikdörtgen alanı.
 - `success`: İşlemin başarılı olup olmadığını belirtir.
 
 ## Projeyi İndirme
 
-Terminali açarak GitHub deposunu klonlayın:
-
-```bash
-git clone https://github.com/canonacan/RectangleArea_Servis.git
-```
-
-Projeyi ROS 2 workspace'inizin `src` klasörüne indirmek için:
+Öncelikle ROS 2 workspace'inizin `src` klasörüne geçin:
 
 ```bash
 mkdir -p ~/robotik/ros2_ws/src
 cd ~/robotik/ros2_ws/src
-git clone https://github.com/canonacan/RectangleArea_Servis.git
+```
+
+GitHub deposunu klonlayın:
+
+```bash
+git clone https://github.com/canonacan/rectanglearea_servis.git
 ```
 
 ## Derleme
@@ -106,7 +107,7 @@ source install/setup.bash
 
 ### 1. Servis Sunucusu
 
-İlk terminalde:
+İlk terminalde aşağıdaki komutları çalıştırın:
 
 ```bash
 cd ~/robotik/ros2_ws
@@ -117,7 +118,7 @@ ros2 run alan_py server
 
 ### 2. Servis İstemcisi
 
-İkinci terminalde:
+İkinci terminalde aşağıdaki komutları çalıştırın:
 
 ```bash
 cd ~/robotik/ros2_ws
@@ -174,16 +175,4 @@ success=True
 
 Proje aşağıdaki senaryolarla test edilmiştir:
 
-1. Servis sunucusunun başlatılması.
-2. İstemci üzerinden pozitif değerlerle alan hesaplanması.
-3. Negatif değerlerin reddedilmesi.
-4. ROS 2 komut satırı üzerinden doğrudan servis çağrısı.
-
-Testlere ait ekran görüntüleri `ekran-goruntuleri` klasöründe bulunmaktadır.
-
-## Geliştirici
-
-**Muhammed Can Önaçan**
-
-Konya Teknik Üniversitesi  
-Yazılım Mühendisliği
+1. Servis sunuc
