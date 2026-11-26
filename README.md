@@ -175,4 +175,16 @@ success=True
 
 Proje aşağıdaki senaryolarla test edilmiştir:
 
-1. Servis sunuc
+1. Servis sunucusunun başlatılması.
+2. İstemci üzerinden pozitif değerlerle alan hesaplanması.
+3. Negatif değerlerin reddedilmesi.
+4. ROS 2 komut satırı üzerinden doğrudan servis çağrısı.
+
+Testlere ait ekran görüntüleri `ekran_görüntüleri` klasöründe bulunmaktadır.
+
+## Geliştirici
+
+**Muhammed Can Önaçan**
+
+Konya Teknik Üniversitesi  
+Yazılım Mühendisliği
